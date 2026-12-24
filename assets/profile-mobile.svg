@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="230" viewBox="0 0 680 230" role="img" aria-labelledby="title desc">
+  <title id="title">Jing (Jesse) Wang · Quantitative Finance and Machine Learning</title>
+  <desc id="desc">One path through a recombining binomial tree, inspired by the American put option project.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".25">
+      <stop stop-color="#101d32"/>
+      <stop offset="1" stop-color="#103740"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="680" height="230" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="680" height="230" fill="url(#ink)"/>
+    <g fill="none" stroke="#72bfc1" stroke-width="1.6" opacity=".44">
+      <path d="M445 115l41 24m-41 -24l41 -24
+               M486 91l41 24m-41 -24l41 -24
+               M486 139l41 24m-41 -24l41 -24
+               M527 67l41 24m-41 -24l41 -24
+               M527 115l41 24m-41 -24l41 -24
+               M527 163l41 24m-41 -24l41 -24
+               M568 43l41 24m-41 -24l41 -24
+               M568 91l41 24m-41 -24l41 -24
+               M568 139l41 24m-41 -24l41 -24
+               M568 187l41 24m-41 -24l41 -24
+               M609 19l41 24m-41 -24l41 -24
+               M609 67l41 24m-41 -24l41 -24
+               M609 115l41 24m-41 -24l41 -24
+               M609 163l41 24m-41 -24l41 -24
+               M609 211l41 24m-41 -24l41 -24
+               M650 -5l41 24m-41 -24l41 -24
+               M650 43l41 24m-41 -24l41 -24
+               M650 91l41 24m-41 -24l41 -24
+               M650 139l41 24m-41 -24l41 -24
+               M650 187l41 24m-41 -24l41 -24
+               M650 235l41 24m-41 -24l41 -24"/>
+    </g>
+    <g fill="#82cdca">
+      <circle cx="486" cy="139" r="3.9"/>
+      <circle cx="527" cy="67" r="3.9"/>
+      <circle cx="527" cy="163" r="3.9"/>
+      <circle cx="568" cy="43" r="3.9"/>
+      <circle cx="568" cy="91" r="3.9"/>
+      <circle cx="568" cy="187" r="3.9"/>
+      <circle cx="609" cy="19" r="3.9"/>
+      <circle cx="609" cy="67" r="3.9"/>
+      <circle cx="609" cy="163" r="3.9"/>
+      <circle cx="609" cy="211" r="3.9"/>
+      <circle cx="650" cy="43" r="3.9"/>
+      <circle cx="650" cy="139" r="3.9"/>
+      <circle cx="650" cy="187" r="3.9"/>
+    </g>
+    <polyline points="445,115 486,91 527,115 568,139 609,115 650,91" fill="none" stroke="#ffd194" stroke-width="3.5" stroke-linejoin="round"/>
+    <g fill="#ffd194" stroke="#14333f" stroke-width="2">
+      <circle cx="445" cy="115" r="7"/>
+      <circle cx="486" cy="91" r="5.5"/>
+      <circle cx="527" cy="115" r="5.5"/>
+      <circle cx="568" cy="139" r="5.5"/>
+      <circle cx="609" cy="115" r="5.5"/>
+      <circle cx="650" cy="91" r="7"/>
+    </g>
+    <circle cx="650" cy="91" r="13" fill="none" stroke="#ffd194" stroke-width="1.5"/>
+    <text x="32" y="83" fill="#fffbf0" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="44" letter-spacing="-1">Jing (Jesse) Wang</text>
+    <text x="34" y="139" fill="#a7dbd8" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="26">
+      <tspan x="34">Quantitative Finance</tspan>
+      <tspan x="34" dy="35">&amp; Machine Learning</tspan>
+    </text>
+  </g>
+</svg>
